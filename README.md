@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Aaron Archer — AI Systems & Full-Stack Product Engineer" width="100%" />
+  <img src="./assets/hero.svg" alt="Aaron at Digital Prodigy — AI Systems & Full-Stack Product Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -330,7 +330,7 @@ REST APIs, webhooks, Cloudinary/S3 media, Stripe, Twilio, n8n, email, AI provide
 
 I am strongest when I can own an implementation stream end-to-end: architecture, data flow, integrations, testing, reliability and getting the complete product shipped.
 
-<a href="https://digitalprodigy.dev"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-digitalprodigy.dev-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Aaron Archer's work" /></a>
+<a href="https://digitalprodigy.dev"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-digitalprodigy.dev-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Aaron at Digital Prodigy's work" /></a>
 <a href="https://github.com/ProdigyProjectStudios?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
 
 <br/><br/>
