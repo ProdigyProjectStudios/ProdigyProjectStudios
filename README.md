@@ -68,6 +68,12 @@ The demonstration uses synthetic business data. Observed intervals are measured 
 
 A SQL-backed workflow engine, document-review surface and property operations product share a versioned execution and evidence model.
 
+![IntegrationOS public sandbox execution trace](assets/showcase/integrationos.webp)
+
+<table><tr><td width="50%" valign="top"><img src="assets/showcase/document-ai.webp" alt="Document AI fictional lease evidence" width="100%" /><br/><sub>Document AI — review and evidence</sub></td><td width="50%" valign="top"><img src="assets/showcase/propertyops.webp" alt="PropertyOps synthetic visitor workspace" width="100%" /><br/><sub>PropertyOps — operational register</sub></td></tr></table>
+
+<sub>Actual captures from the synthetic public sandbox; provider side effects are simulated.</sub>
+
 | System | Implemented engineering |
 | --- | --- |
 | **IntegrationOS** | Validated DAGs, atomic queue claims, scoped idempotency, leases, bounded retries, node checkpoints, approval/resume and durable execution traces. |
@@ -95,6 +101,16 @@ An accounts-payable investigation workspace that connects vendor correspondence,
 - Synthetic sample and source tests; no claim of live accounting integration, production deployment or corpus-wide accuracy.
 
 `Python` · `PyMuPDF / Tesseract` · `scikit-learn` · `Node.js` · `JavaScript`
+
+```mermaid
+flowchart LR
+    A[SQL and document intake] --> B[Local extraction and classification]
+    B --> C[Evidence index]
+    C --> D[Deterministic query tools]
+    D --> E[Bounded conversational model]
+    D --> F[Source records and exceptions]
+    E --> F
+```
 
 Source and demo publication pending confidentiality and rights review.
 
