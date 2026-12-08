@@ -39,7 +39,15 @@ A typed specialist-agent state machine with retrieval, structured outputs, human
 
 **Process discovery, investigation and automation design** · Independent engineering build · Initial build ~3–4 days
 
-<img src="assets/showcase/monolith-overview.jpg" alt="MONOLITH operational field using synthetic events" width="100%" />
+<img src="assets/showcase/supplied/monolith-overview.webp" alt="MONOLITH operational field, synthetic demo" width="100%" />
+
+<table><tr>
+<td width="50%"><img src="assets/showcase/supplied/monolith-business-map.webp" alt="MONOLITH business map and handoff atlas" width="100%" /><br/><sub>Business map and handoffs</sub></td>
+<td width="50%"><img src="assets/showcase/supplied/monolith-process-explorer.webp" alt="MONOLITH process explorer" width="100%" /><br/><sub>Process explorer</sub></td>
+</tr><tr>
+<td width="50%"><img src="assets/showcase/supplied/monolith-agent-studio.webp" alt="MONOLITH specialist agent studio" width="100%" /><br/><sub>Specialist agent studio</sub></td>
+<td width="50%"><img src="assets/showcase/supplied/monolith-sources.webp" alt="MONOLITH data sources and evidence" width="100%" /><br/><sub>Data sources and evidence</sub></td>
+</tr></table>
 
 MONOLITH reconstructs processes from business events, investigates delays and evaluates alternative interventions against explicit assumptions. It preserves evidence and keeps implementation decisions with people.
 
@@ -55,7 +63,7 @@ MONOLITH reconstructs processes from business events, investigates delays and ev
 <details>
 <summary><b>Inspect the investigation interface</b></summary>
 
-<img src="assets/showcase/monolith-investigation.jpg" alt="MONOLITH evidence-linked investigation" width="100%" />
+<img src="assets/showcase/supplied/monolith-agent-studio.webp" alt="MONOLITH specialist investigation studio" width="100%" />
 
 The demonstration uses synthetic business data. Observed intervals are measured from events; projected improvements are simulations, not customer outcomes.
 </details>
@@ -209,7 +217,15 @@ React + Strapi/PostgreSQL property platform. Structured property and inquiry sch
 
 ### HUMN — Cinematic scroll-film experience
 
-<img src="assets/showcase/humn-hero.jpg" alt="HUMN cinematic opening scene" width="100%" />
+<img src="assets/showcase/supplied/humn-hero.webp" alt="HUMN cinematic opening scene" width="100%" />
+
+<table><tr>
+<td width="50%"><img src="assets/showcase/supplied/humn-neural.webp" alt="HUMN neural visual" width="100%" /><br/><sub>Neural visual</sub></td>
+<td width="50%"><img src="assets/showcase/supplied/humn-origin.webp" alt="HUMN origin chapter" width="100%" /><br/><sub>Origin</sub></td>
+</tr><tr>
+<td width="50%"><img src="assets/showcase/supplied/humn-judgment.webp" alt="HUMN judgment chapter" width="100%" /><br/><sub>Judgment</sub></td>
+<td width="50%"><img src="assets/showcase/supplied/humn-evolve.webp" alt="HUMN evolve chapter" width="100%" /><br/><sub>Evolve</sub></td>
+</tr></table>
 
 React/Vite experience composed of film sequences and interactive sections, using GSAP, Lenis and Three.js for scroll-led motion and visual storytelling.
 
