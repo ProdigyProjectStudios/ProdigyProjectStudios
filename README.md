@@ -100,6 +100,17 @@ A SQL-backed workflow engine, document-review surface and property operations pr
 
 **Read-only financial evidence investigation** · Standalone engineering project · Source currently private
 
+<img src="assets/showcase/commercial/ledgerdesk-investigation.webp" alt="LedgerDesk AP investigation desk" width="100%" />
+
+<table><tr>
+<td width="50%" valign="top"><img src="assets/showcase/commercial/ledgerdesk-evidence.webp" alt="LedgerDesk AP evidence index" width="100%" /><br/><sub>Evidence index</sub></td>
+<td width="50%" valign="top"><img src="assets/showcase/commercial/ledgerdesk-review.webp" alt="LedgerDesk AP review queue" width="100%" /><br/><sub>Review queue</sub></td>
+</tr></table>
+
+<img src="assets/showcase/commercial/ledgerdesk-quality.webp" alt="LedgerDesk AP quality report" width="100%" />
+
+<sub>Quality report · classification and attachment coverage</sub>
+
 An accounts-payable investigation workspace that connects vendor correspondence, invoice documents and reconciliation evidence without inventing missing financial facts.
 
 - Streamed SQL snapshot ingestion, ZIP attachment parsing, bounded OCR and SHA-256 deduplication.
@@ -159,7 +170,7 @@ The showcase demonstrates consultation and voice interfaces; it is not a claim o
 
 I worked as lead engineer across much of Scott Oldford’s digital product ecosystem, collaborating in a small team on digital products and AI-led experiences. My work on Online Scaling Agents included subscription experiences, scaling agents, and training and session flows. ScottOldford.com and Online Business Accelerator are presented as one platform here.
 
-<img src="assets/showcase/commercial/scott-oldford.webp" alt="Scott Oldford website" width="100%" />
+<img src="assets/showcase/commercial/scott-oldford.webp" alt="Scott Oldford training and video landing page" width="100%" />
 
 **ScottOldford.com** · [Visit platform](https://scottoldford.com)
 
