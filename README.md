@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Aaron at Digital Prodigy — AI systems and full-stack product engineering" width="100%" />
+  <img src="./assets/editorial-hero.svg" alt="Aaron at Digital Prodigy — AI systems and full-stack product engineering" width="100%" />
 </p>
 
 <h3 align="center">AI-native software engineering · infrastructure · premium digital product delivery</h3>
@@ -31,7 +31,7 @@ A typed specialist-agent state machine with retrieval, structured outputs, human
 
 `TypeScript` · `Node.js` · `Python / FastAPI` · `PostgreSQL / pgvector` · `OpenAI`
 
-[Source](https://github.com/ProdigyProjectStudios/agentops-command-center) · [Showcase](https://agentops.digitalprodigy.dev) · [Evaluation design](https://github.com/ProdigyProjectStudios/agentops-command-center/blob/main/docs/connected-proof-and-evaluations.md) · [Agent implementation](https://github.com/ProdigyProjectStudios/agentops-command-center/blob/main/artifacts/api-server/src/lib/agents/base-agent.ts) · [Approval routes](https://github.com/ProdigyProjectStudios/agentops-command-center/blob/main/artifacts/api-server/src/routes/approvals.ts)
+[Source](https://github.com/ProdigyProjectStudios/agentops-command-center) · [Showcase](https://agentops.digitalprodigy.dev) · [Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/agentops.md) · [Evaluation design](https://github.com/ProdigyProjectStudios/agentops-command-center/blob/main/docs/connected-proof-and-evaluations.md) · [Agent implementation](https://github.com/ProdigyProjectStudios/agentops-command-center/blob/main/artifacts/api-server/src/lib/agents/base-agent.ts) · [Approval routes](https://github.com/ProdigyProjectStudios/agentops-command-center/blob/main/artifacts/api-server/src/routes/approvals.ts)
 
 ---
 
@@ -50,7 +50,7 @@ MONOLITH reconstructs processes from business events, investigates delays and ev
 
 `Next.js / React` · `Python / FastAPI` · `PostgreSQL / pgvector` · `Redis / RQ` · `Pyodide`
 
-[Source](https://github.com/ProdigyProjectStudios/MONOLITH) · [Showcase](https://monolith.digitalprodigy.dev/) · [Engineering overview](https://github.com/ProdigyProjectStudios/MONOLITH/blob/main/docs/engineering-overview.md) · [Evaluation implementation](https://github.com/ProdigyProjectStudios/MONOLITH/blob/main/apps/api/monolith/evaluation.py)
+[Source](https://github.com/ProdigyProjectStudios/MONOLITH) · [Showcase](https://monolith.digitalprodigy.dev/) · [Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/monolith.md) · [Engineering overview](https://github.com/ProdigyProjectStudios/MONOLITH/blob/main/docs/engineering-overview.md) · [Evaluation implementation](https://github.com/ProdigyProjectStudios/MONOLITH/blob/main/apps/api/monolith/evaluation.py)
 
 <details>
 <summary><b>Inspect the investigation interface</b></summary>
@@ -116,6 +116,41 @@ flowchart LR
 
 ---
 
+### Syntra — AI consultation showcase
+
+**Structured consultation and voice interfaces** · Independent engineering build
+
+Syntra brings consultation, advisor routes and structured briefs into a single product experience. Its Express API supports conversation and voice-session endpoints, with PostgreSQL and Drizzle persistence for conversations and briefs.
+
+`Express` · `PostgreSQL / Drizzle` · `Voice sessions`
+
+[Source](https://github.com/ProdigyProjectStudios/Syntra) · [Showcase](https://syntra.digitalprodigy.dev) · [Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/syntra.md)
+
+The showcase demonstrates consultation and voice interfaces; it is not a claim of autonomous service delivery.
+
+---
+
+## 02 — Commercial Full-Stack Products and SaaS
+
+<sub><b>CLIENT DELIVERY / COMMERCIAL WORKFLOWS / PRODUCT ARCHITECTURE</b></sub>
+
+### Aurixa — Luxury real estate intelligence
+
+**Commissioned client delivery** · Initial build ~2 weeks
+
+<img src="https://raw.githubusercontent.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence/main/docs/screenshots/home-hero.png" alt="Aurixa property platform homepage" width="100%" />
+
+React + Strapi/PostgreSQL property platform. Structured property and inquiry schemas, media delivery, AI enrichment routes and automation handoff.
+
+[Source](https://github.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence) · [Showcase](https://aurixa.digitalprodigy.dev) · [Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/aurixa.md)
+
+<details>
+<summary><b>Explore the property experience</b></summary>
+<table><tr><td width="50%"><img src="https://raw.githubusercontent.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence/main/docs/screenshots/property-discovery.png" alt="Aurixa property discovery" width="100%"/></td><td width="50%"><img src="https://raw.githubusercontent.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence/main/docs/screenshots/property-detail.png" alt="Aurixa property detail" width="100%"/></td></tr></table>
+</details>
+
+---
+
 ### FlowCraft AI
 
 **Visual AI workflow automation** · Independent engineering build
@@ -130,24 +165,20 @@ flowchart LR
 
 ---
 
-## 02 — Commercial Full-Stack Products and SaaS
-
-<sub><b>CLIENT DELIVERY / COMMERCIAL WORKFLOWS / PRODUCT ARCHITECTURE</b></sub>
-
 <table><tr>
-<td width="50%" valign="top">
-<h3>Aurixa</h3>
-<p><sub><b>Commissioned client delivery · ~2 weeks</b></sub></p>
-<img src="https://raw.githubusercontent.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence/main/docs/screenshots/home-hero.png" alt="Aurixa application screenshot" width="100%" />
-<p>React + Strapi/PostgreSQL property platform. Structured property and inquiry schemas, media delivery, AI enrichment routes and automation handoff.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence">Source</a> · <a href="https://aurixa.digitalprodigy.dev">Showcase</a></p>
-</td>
 <td width="50%" valign="top">
 <h3>PrestigeEdge</h3>
 <p><sub><b>Client-work case study · staged implementation</b></sub></p>
 <img src="assets/showcase/prestigeedge-deal-room.jpg" alt="PrestigeEdge application screenshot" width="100%" />
 <p>JWT/role-based access, property operations, NDA-gated Deal Room, envelope ownership and staged disclosure. Signature-provider boundary includes demo behavior.</p>
 <p><a href="https://github.com/ProdigyProjectStudios/prestigeedge-proptech-platform">Source</a> · <a href="https://prestige-edge.digitalprodigy.dev">Showcase</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Altura</h3>
+<p><sub><b>Independent hospitality prototype</b></sub></p>
+<img src="assets/showcase/altura-admin.jpg" alt="Altura application screenshot" width="100%" />
+<p>Express/PostgreSQL, staff sessions, booking context, structured AI operations, human approval and allowlisted actions with audited handoff. Booking and checkout remain demo-scoped.</p>
+<p><a href="https://github.com/ProdigyProjectStudios/altura">Source</a> · <a href="https://altura.digitalprodigy.dev">Showcase</a></p>
 </td>
 </tr></table>
 
@@ -168,21 +199,7 @@ flowchart LR
 </td>
 </tr></table>
 
-<table><tr>
-<td width="50%" valign="top">
-<h3>Syntra</h3>
-<p><sub><b>AI consultation showcase</b></sub></p>
-<p>Express advisor routes, PostgreSQL/Drizzle conversation and brief persistence, structured consultation and voice-session endpoints. Not a claim of autonomous service delivery.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/Syntra">Source</a> · <a href="https://syntra.digitalprodigy.dev">Showcase</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>Altura</h3>
-<p><sub><b>Independent hospitality prototype</b></sub></p>
-<img src="assets/showcase/altura-admin.jpg" alt="Altura application screenshot" width="100%" />
-<p>Express/PostgreSQL, staff sessions, booking context, structured AI operations, human approval and allowlisted actions with audited handoff. Booking and checkout remain demo-scoped.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/altura">Source</a> · <a href="https://altura.digitalprodigy.dev">Showcase</a></p>
-</td>
-</tr></table>
+
 
 ---
 
