@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/editorial-hero.svg" alt="Aaron at Digital Prodigy — AI systems and full-stack product engineering" width="100%" />
+  <img src="./assets/hero.svg" alt="Aaron at Digital Prodigy — AI systems and full-stack product engineering" width="100%" />
 </p>
 
 <h3 align="center">AI-native software engineering · infrastructure · premium digital product delivery</h3>
