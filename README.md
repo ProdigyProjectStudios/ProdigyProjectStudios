@@ -258,29 +258,16 @@ A packaging and machinery homepage concept developed through Design Studio Perth
 
 [View concept](https://mormac.designstudioperth.com.au)
 
-<img src="assets/showcase/mormac/product-range.webp" alt="Mormac packaging product range" width="100%" />
-
-<sub>Packaging range</sub>
-
-<img src="assets/showcase/mormac/machinery.webp" alt="Mormac machinery selection" width="100%" />
-
-<sub>Machinery selection</sub>
-
-<img src="assets/showcase/mormac/flute-selector.webp" alt="Mormac carton flute selector" width="100%" />
-
-<sub>Carton flute specification</sub>
-
-<img src="assets/showcase/mormac/service-record.webp" alt="Mormac service record section" width="100%" />
-
-<sub>Service record</sub>
-
-<img src="assets/showcase/mormac/demo-process.webp" alt="Mormac machinery demonstration process" width="100%" />
-
-<sub>Demonstration process</sub>
-
-<img src="assets/showcase/mormac/enquiry.webp" alt="Mormac enquiry section" width="100%" />
-
-<sub>Enquiry</sub>
+<table><tr>
+<td width="50%" valign="top"><img src="assets/showcase/mormac/product-range.webp" alt="Mormac packaging product range" width="100%" /><br/><sub>Packaging range</sub></td>
+<td width="50%" valign="top"><img src="assets/showcase/mormac/machinery.webp" alt="Mormac machinery selection" width="100%" /><br/><sub>Machinery selection</sub></td>
+</tr><tr>
+<td width="50%" valign="top"><img src="assets/showcase/mormac/flute-selector.webp" alt="Mormac carton flute selector" width="100%" /><br/><sub>Carton flute specification</sub></td>
+<td width="50%" valign="top"><img src="assets/showcase/mormac/service-record.webp" alt="Mormac service record section" width="100%" /><br/><sub>Service record</sub></td>
+</tr><tr>
+<td width="50%" valign="top"><img src="assets/showcase/mormac/demo-process.webp" alt="Mormac machinery demonstration process" width="100%" /><br/><sub>Demonstration process</sub></td>
+<td width="50%" valign="top"><img src="assets/showcase/mormac/enquiry.webp" alt="Mormac enquiry section" width="100%" /><br/><sub>Enquiry</sub></td>
+</tr></table>
 
 This is a visual showcase of a homepage concept, not a claim of a completed full-site rebuild. Client source code is not included.
 
