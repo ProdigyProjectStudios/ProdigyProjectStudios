@@ -221,9 +221,32 @@ React/TypeScript delivery showcase with supplied brand artwork, locally served o
 
 [Source](https://github.com/ProdigyProjectStudios/wattlebridge-technical-recruitment) · [Showcase](https://wattlebridge.digitalprodigy.dev/) · [Motion implementation](https://github.com/ProdigyProjectStudios/wattlebridge-technical-recruitment/blob/main/src/motion.ts)
 
-### Design Studio Perth — Packaging website concept
+### Mormac — Packaging website concept
 
-A premium homepage concept developed in one day as part of Design Studio Perth work. Client identity, live link and imagery are withheld pending publication permission. This is not a completed full-site rebuild.
+**Design Studio Perth** · Initial homepage concept developed in one day
+
+<img src="assets/showcase/mormac/hero.webp" alt="Mormac homepage concept with packaging machinery visual" width="100%" />
+
+A packaging and machinery homepage concept developed through Design Studio Perth. The work brings product discovery, machinery browsing and enquiry pathways together in a distinctive industrial visual language. The one-day timeline refers to the initial homepage concept, with subsequent refinement separate from that initial build.
+
+[View concept](https://mormac.designstudioperth.com.au)
+
+<details>
+<summary><b>Explore the concept — product range, machinery and material specification</b></summary>
+
+<table><tr>
+<td width="50%"><img src="assets/showcase/mormac/product-range.webp" alt="Mormac packaging product range" width="100%" /><br/><sub>Packaging range</sub></td>
+<td width="50%"><img src="assets/showcase/mormac/machinery.webp" alt="Mormac machinery selection" width="100%" /><br/><sub>Machinery selection</sub></td>
+</tr><tr>
+<td width="50%"><img src="assets/showcase/mormac/flute-selector.webp" alt="Mormac carton flute selector" width="100%" /><br/><sub>Carton flute specification</sub></td>
+<td width="50%"><img src="assets/showcase/mormac/service-record.webp" alt="Mormac service record section" width="100%" /><br/><sub>Service record</sub></td>
+</tr><tr>
+<td width="50%"><img src="assets/showcase/mormac/demo-process.webp" alt="Mormac machinery demonstration process" width="100%" /><br/><sub>Demonstration process</sub></td>
+<td width="50%"><img src="assets/showcase/mormac/enquiry.webp" alt="Mormac enquiry section" width="100%" /><br/><sub>Enquiry</sub></td>
+</tr></table>
+</details>
+
+This is a visual showcase of a homepage concept, not a claim of a completed full-site rebuild. Client source code is not included.
 
 ---
 
