@@ -20,7 +20,7 @@
 
 **Controlled multi-agent operations** · Independent engineering build · Initial build ~1 week
 
-<img src="https://raw.githubusercontent.com/ProdigyProjectStudios/agentops-command-center/main/docs/screenshots/dashboard.png" alt="AgentOps operator dashboard" width="100%" />
+<img src="assets/showcase/agentops-dashboard.png" alt="AgentOps operator dashboard" width="100%" />
 
 A typed specialist-agent state machine with retrieval, structured outputs, human decisions and inspectable execution. The operator surface brings the control plane, approvals, proof runs and evaluation results together.
 
@@ -31,7 +31,7 @@ A typed specialist-agent state machine with retrieval, structured outputs, human
 
 `TypeScript` · `Node.js` · `Python / FastAPI` · `PostgreSQL / pgvector` · `OpenAI`
 
-[Source](https://github.com/ProdigyProjectStudios/agentops-command-center) · [Showcase](https://agentops.digitalprodigy.dev) · [Evaluation design](https://github.com/ProdigyProjectStudios/agentops-command-center/blob/main/docs/connected-proof-and-evaluations.md) · [Agent implementation](https://github.com/ProdigyProjectStudios/agentops-command-center/blob/main/artifacts/api-server/src/lib/agents/base-agent.ts) · [Approval routes](https://github.com/ProdigyProjectStudios/agentops-command-center/blob/main/artifacts/api-server/src/routes/approvals.ts)
+[Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/agentops.md) · [Showcase](https://agentops.digitalprodigy.dev) · [Evaluation design](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/agentops.md#evaluation-design) · [Orchestration](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/agentops.md#orchestration-and-state) · [Approval and control](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/agentops.md#approval-and-control)
 
 ---
 
@@ -39,7 +39,7 @@ A typed specialist-agent state machine with retrieval, structured outputs, human
 
 **Process discovery, investigation and automation design** · Independent engineering build · Initial build ~3–4 days
 
-<img src="https://raw.githubusercontent.com/ProdigyProjectStudios/MONOLITH/main/docs/screenshots/overview.jpg" alt="MONOLITH operational field using synthetic events" width="100%" />
+<img src="assets/showcase/monolith-overview.jpg" alt="MONOLITH operational field using synthetic events" width="100%" />
 
 MONOLITH reconstructs processes from business events, investigates delays and evaluates alternative interventions against explicit assumptions. It preserves evidence and keeps implementation decisions with people.
 
@@ -50,12 +50,12 @@ MONOLITH reconstructs processes from business events, investigates delays and ev
 
 `Next.js / React` · `Python / FastAPI` · `PostgreSQL / pgvector` · `Redis / RQ` · `Pyodide`
 
-[Source](https://github.com/ProdigyProjectStudios/MONOLITH) · [Showcase](https://monolith.digitalprodigy.dev/) · [Engineering overview](https://github.com/ProdigyProjectStudios/MONOLITH/blob/main/docs/engineering-overview.md) · [Evaluation implementation](https://github.com/ProdigyProjectStudios/MONOLITH/blob/main/apps/api/monolith/evaluation.py)
+[Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/monolith.md) · [Showcase](https://monolith.digitalprodigy.dev/) · [Engineering overview](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/monolith.md#engineering-scope) · [Evaluation implementation overview](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/monolith.md#evaluation-implementation)
 
 <details>
 <summary><b>Inspect the investigation interface</b></summary>
 
-<img src="https://raw.githubusercontent.com/ProdigyProjectStudios/MONOLITH/main/docs/screenshots/investigation.jpg" alt="MONOLITH evidence-linked investigation" width="100%" />
+<img src="assets/showcase/monolith-investigation.jpg" alt="MONOLITH evidence-linked investigation" width="100%" />
 
 The demonstration uses synthetic business data. Observed intervals are measured from events; projected improvements are simulations, not customer outcomes.
 </details>
@@ -84,7 +84,7 @@ A SQL-backed workflow engine, document-review surface and property operations pr
 
 `React Flow` · `TypeScript / JavaScript` · `Worker runtime` · `D1 / SQLite` · `OpenTelemetry`
 
-[Interactive ecosystem showcase](https://integrationos.digitalprodigy.dev/portfolio) · Source publication pending review
+[Interactive ecosystem showcase](https://integrationos.digitalprodigy.dev/portfolio) · [Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/integrationos.md)
 
 ---
 
@@ -112,7 +112,7 @@ flowchart LR
     E --> F
 ```
 
-Source and demo publication pending confidentiality and rights review.
+[Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/ledgerdesk.md) · Source private; demo publication pending confidentiality and rights review.
 
 ---
 
@@ -121,11 +121,11 @@ Source and demo publication pending confidentiality and rights review.
 **Visual AI workflow automation** · Independent engineering build
 
 <table><tr><td width="58%" valign="top">
-<img src="https://raw.githubusercontent.com/ProdigyProjectStudios/flowcraft-ai/main/docs/screenshots/workflow-builder.png" alt="FlowCraft visual workflow builder" width="100%" />
+<img src="assets/showcase/flowcraft-workflow.png" alt="FlowCraft visual workflow builder" width="100%" />
 </td><td width="42%" valign="top">
 <p>React Flow canvas backed by a server-side DAG executor with dependency ordering, multi-provider AI services and execution records. Custom agents and workflow composition are implemented; billing is not presented as a verified production service.</p>
 <p><code>React Flow</code> · <code>Express</code> · <code>TypeScript</code> · <code>PostgreSQL / Drizzle</code></p>
-<p><a href="https://github.com/ProdigyProjectStudios/flowcraft-ai">Source</a> · <a href="https://ai-workflow-master.digitalprodigy.dev">Showcase</a> · <a href="https://github.com/ProdigyProjectStudios/flowcraft-ai/blob/main/server/services/workflowEngine.ts">Executor</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/flowcraft.md">Engineering case study</a> · <a href="https://ai-workflow-master.digitalprodigy.dev">Showcase</a> · <a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/flowcraft.md#executor">Executor overview</a></p>
 </td></tr></table>
 
 ---
@@ -140,14 +140,14 @@ Source and demo publication pending confidentiality and rights review.
 <p><sub><b>Commissioned client delivery · ~2 weeks</b></sub></p>
 <img src="https://raw.githubusercontent.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence/main/docs/screenshots/home-hero.png" alt="Aurixa application screenshot" width="100%" />
 <p>React + Strapi/PostgreSQL property platform. Structured property and inquiry schemas, media delivery, AI enrichment routes and automation handoff.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence">Source</a> · <a href="https://aurixa.digitalprodigy.dev">Showcase</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/aurixa.md">Engineering case study</a> · <a href="https://aurixa.digitalprodigy.dev">Showcase</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>PrestigeEdge</h3>
 <p><sub><b>Client-work case study · staged implementation</b></sub></p>
-<img src="https://raw.githubusercontent.com/ProdigyProjectStudios/prestigeedge-proptech-platform/main/docs/screenshots/deal-room.jpg" alt="PrestigeEdge application screenshot" width="100%" />
+<img src="assets/showcase/prestigeedge-deal-room.jpg" alt="PrestigeEdge application screenshot" width="100%" />
 <p>JWT/role-based access, property operations, NDA-gated Deal Room, envelope ownership and staged disclosure. Signature-provider boundary includes demo behavior.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/prestigeedge-proptech-platform">Source</a> · <a href="https://prestige-edge.digitalprodigy.dev">Showcase</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/prestigeedge.md">Engineering case study</a> · <a href="https://prestige-edge.digitalprodigy.dev">Showcase</a></p>
 </td>
 </tr></table>
 
@@ -155,16 +155,16 @@ Source and demo publication pending confidentiality and rights review.
 <td width="50%" valign="top">
 <h3>NEXUS AI Assets</h3>
 <p><sub><b>Independent portfolio platform</b></sub></p>
-<img src="https://raw.githubusercontent.com/ProdigyProjectStudios/nexus-ai-assets/main/docs/screenshots/admin-command-center.png" alt="NEXUS AI Assets application screenshot" width="100%" />
+<img src="assets/showcase/nexus-admin.png" alt="NEXUS AI Assets application screenshot" width="100%" />
 <p>Express/MongoDB project and payment workflows, authenticated client/admin routes, real-time communication and an AI support endpoint grounded in project context.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/nexus-ai-assets">Source</a> · <a href="https://nexus-ai.digitalprodigy.dev">Showcase</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/nexus.md">Engineering case study</a> · <a href="https://nexus-ai.digitalprodigy.dev">Showcase</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Flow Analytics</h3>
 <p><sub><b>Independent SaaS showcase</b></sub></p>
-<img src="https://raw.githubusercontent.com/ProdigyProjectStudios/flow-analytics/main/docs/screenshots/dashboard.png" alt="Flow Analytics application screenshot" width="100%" />
+<img src="assets/showcase/flow-analytics-dashboard.png" alt="Flow Analytics application screenshot" width="100%" />
 <p>Agency reporting and ROI tooling; Supabase schema and row-level policies for profiles, clients, analytics and subscription data. AI and billing integrations require configuration.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/flow-analytics">Source</a> · <a href="https://flow-analytics.replit.app/">Showcase</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/flow-analytics.md">Engineering case study</a> · <a href="https://flow-analytics.replit.app/">Showcase</a></p>
 </td>
 </tr></table>
 
@@ -173,14 +173,14 @@ Source and demo publication pending confidentiality and rights review.
 <h3>Syntra</h3>
 <p><sub><b>AI consultation showcase</b></sub></p>
 <p>Express advisor routes, PostgreSQL/Drizzle conversation and brief persistence, structured consultation and voice-session endpoints. Not a claim of autonomous service delivery.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/Syntra">Source</a> · <a href="https://syntra.digitalprodigy.dev">Showcase</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/syntra.md">Engineering case study</a> · <a href="https://syntra.digitalprodigy.dev">Showcase</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Altura</h3>
 <p><sub><b>Independent hospitality prototype</b></sub></p>
-<img src="https://raw.githubusercontent.com/ProdigyProjectStudios/altura/main/screenshots/ai-operations-admin.jpg" alt="Altura application screenshot" width="100%" />
+<img src="assets/showcase/altura-admin.jpg" alt="Altura application screenshot" width="100%" />
 <p>Express/PostgreSQL, staff sessions, booking context, structured AI operations, human approval and allowlisted actions with audited handoff. Booking and checkout remain demo-scoped.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/altura">Source</a> · <a href="https://altura.digitalprodigy.dev">Showcase</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/altura.md">Engineering case study</a> · <a href="https://altura.digitalprodigy.dev">Showcase</a></p>
 </td>
 </tr></table>
 
@@ -192,17 +192,17 @@ Source and demo publication pending confidentiality and rights review.
 
 ### HUMN — Cinematic scroll-film experience
 
-<img src="https://raw.githubusercontent.com/ProdigyProjectStudios/HUMN/main/screenshots/humn-hero-final.jpg" alt="HUMN cinematic opening scene" width="100%" />
+<img src="assets/showcase/humn-hero.jpg" alt="HUMN cinematic opening scene" width="100%" />
 
 React/Vite experience composed of film sequences and interactive sections, using GSAP, Lenis and Three.js for scroll-led motion and visual storytelling.
 
-[Source](https://github.com/ProdigyProjectStudios/HUMN) · [Showcase](https://humn.digitalprodigy.dev/)
+[Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/humn.md) · [Showcase](https://humn.digitalprodigy.dev/)
 
 ### Wattlebridge — Technical recruitment homepage concept
 
 React/TypeScript delivery showcase with supplied brand artwork, locally served optimized imagery, responsive layouts and custom motion. The motion module includes reduced-motion detection, scroll interpolation and cleanup. A homepage concept, not a claim of a commissioned completed site.
 
-[Source](https://github.com/ProdigyProjectStudios/wattlebridge-technical-recruitment) · [Showcase](https://wattlebridge.digitalprodigy.dev/) · [Motion implementation](https://github.com/ProdigyProjectStudios/wattlebridge-technical-recruitment/blob/main/src/motion.ts)
+[Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/wattlebridge.md) · [Showcase](https://wattlebridge.digitalprodigy.dev/) · [Motion implementation overview](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/wattlebridge.md#motion-implementation)
 
 ### Design Studio Perth — Packaging website concept
 
