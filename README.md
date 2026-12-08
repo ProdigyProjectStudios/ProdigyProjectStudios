@@ -31,7 +31,7 @@ A typed specialist-agent state machine with retrieval, structured outputs, human
 
 `TypeScript` · `Node.js` · `Python / FastAPI` · `PostgreSQL / pgvector` · `OpenAI`
 
-[Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/agentops.md) · [Showcase](https://agentops.digitalprodigy.dev) · [Evaluation design](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/agentops.md#evaluation-design) · [Orchestration](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/agentops.md#orchestration-and-state) · [Approval and control](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/agentops.md#approval-and-control)
+[Source](https://github.com/ProdigyProjectStudios/agentops-command-center) · [Showcase](https://agentops.digitalprodigy.dev) · [Evaluation design](https://github.com/ProdigyProjectStudios/agentops-command-center/blob/main/docs/connected-proof-and-evaluations.md) · [Agent implementation](https://github.com/ProdigyProjectStudios/agentops-command-center/blob/main/artifacts/api-server/src/lib/agents/base-agent.ts) · [Approval routes](https://github.com/ProdigyProjectStudios/agentops-command-center/blob/main/artifacts/api-server/src/routes/approvals.ts)
 
 ---
 
@@ -50,7 +50,7 @@ MONOLITH reconstructs processes from business events, investigates delays and ev
 
 `Next.js / React` · `Python / FastAPI` · `PostgreSQL / pgvector` · `Redis / RQ` · `Pyodide`
 
-[Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/monolith.md) · [Showcase](https://monolith.digitalprodigy.dev/) · [Engineering overview](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/monolith.md#engineering-scope) · [Evaluation implementation overview](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/monolith.md#evaluation-implementation)
+[Source](https://github.com/ProdigyProjectStudios/MONOLITH) · [Showcase](https://monolith.digitalprodigy.dev/) · [Engineering overview](https://github.com/ProdigyProjectStudios/MONOLITH/blob/main/docs/engineering-overview.md) · [Evaluation implementation](https://github.com/ProdigyProjectStudios/MONOLITH/blob/main/apps/api/monolith/evaluation.py)
 
 <details>
 <summary><b>Inspect the investigation interface</b></summary>
@@ -125,7 +125,7 @@ flowchart LR
 </td><td width="42%" valign="top">
 <p>React Flow canvas backed by a server-side DAG executor with dependency ordering, multi-provider AI services and execution records. Custom agents and workflow composition are implemented; billing is not presented as a verified production service.</p>
 <p><code>React Flow</code> · <code>Express</code> · <code>TypeScript</code> · <code>PostgreSQL / Drizzle</code></p>
-<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/flowcraft.md">Engineering case study</a> · <a href="https://ai-workflow-master.digitalprodigy.dev">Showcase</a> · <a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/flowcraft.md#executor">Executor overview</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/flowcraft-ai">Source</a> · <a href="https://ai-workflow-master.digitalprodigy.dev">Showcase</a> · <a href="https://github.com/ProdigyProjectStudios/flowcraft-ai/blob/main/server/services/workflowEngine.ts">Executor</a></p>
 </td></tr></table>
 
 ---
@@ -140,14 +140,14 @@ flowchart LR
 <p><sub><b>Commissioned client delivery · ~2 weeks</b></sub></p>
 <img src="https://raw.githubusercontent.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence/main/docs/screenshots/home-hero.png" alt="Aurixa application screenshot" width="100%" />
 <p>React + Strapi/PostgreSQL property platform. Structured property and inquiry schemas, media delivery, AI enrichment routes and automation handoff.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/aurixa.md">Engineering case study</a> · <a href="https://aurixa.digitalprodigy.dev">Showcase</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence">Source</a> · <a href="https://aurixa.digitalprodigy.dev">Showcase</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>PrestigeEdge</h3>
 <p><sub><b>Client-work case study · staged implementation</b></sub></p>
 <img src="assets/showcase/prestigeedge-deal-room.jpg" alt="PrestigeEdge application screenshot" width="100%" />
 <p>JWT/role-based access, property operations, NDA-gated Deal Room, envelope ownership and staged disclosure. Signature-provider boundary includes demo behavior.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/prestigeedge.md">Engineering case study</a> · <a href="https://prestige-edge.digitalprodigy.dev">Showcase</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/prestigeedge-proptech-platform">Source</a> · <a href="https://prestige-edge.digitalprodigy.dev">Showcase</a></p>
 </td>
 </tr></table>
 
@@ -157,14 +157,14 @@ flowchart LR
 <p><sub><b>Independent portfolio platform</b></sub></p>
 <img src="assets/showcase/nexus-admin.png" alt="NEXUS AI Assets application screenshot" width="100%" />
 <p>Express/MongoDB project and payment workflows, authenticated client/admin routes, real-time communication and an AI support endpoint grounded in project context.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/nexus.md">Engineering case study</a> · <a href="https://nexus-ai.digitalprodigy.dev">Showcase</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/nexus-ai-assets">Source</a> · <a href="https://nexus-ai.digitalprodigy.dev">Showcase</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Flow Analytics</h3>
 <p><sub><b>Independent SaaS showcase</b></sub></p>
 <img src="assets/showcase/flow-analytics-dashboard.png" alt="Flow Analytics application screenshot" width="100%" />
 <p>Agency reporting and ROI tooling; Supabase schema and row-level policies for profiles, clients, analytics and subscription data. AI and billing integrations require configuration.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/flow-analytics.md">Engineering case study</a> · <a href="https://flow-analytics.replit.app/">Showcase</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/flow-analytics">Source</a> · <a href="https://flow-analytics.replit.app/">Showcase</a></p>
 </td>
 </tr></table>
 
@@ -173,14 +173,14 @@ flowchart LR
 <h3>Syntra</h3>
 <p><sub><b>AI consultation showcase</b></sub></p>
 <p>Express advisor routes, PostgreSQL/Drizzle conversation and brief persistence, structured consultation and voice-session endpoints. Not a claim of autonomous service delivery.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/syntra.md">Engineering case study</a> · <a href="https://syntra.digitalprodigy.dev">Showcase</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/Syntra">Source</a> · <a href="https://syntra.digitalprodigy.dev">Showcase</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Altura</h3>
 <p><sub><b>Independent hospitality prototype</b></sub></p>
 <img src="assets/showcase/altura-admin.jpg" alt="Altura application screenshot" width="100%" />
 <p>Express/PostgreSQL, staff sessions, booking context, structured AI operations, human approval and allowlisted actions with audited handoff. Booking and checkout remain demo-scoped.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/altura.md">Engineering case study</a> · <a href="https://altura.digitalprodigy.dev">Showcase</a></p>
+<p><a href="https://github.com/ProdigyProjectStudios/altura">Source</a> · <a href="https://altura.digitalprodigy.dev">Showcase</a></p>
 </td>
 </tr></table>
 
@@ -196,13 +196,13 @@ flowchart LR
 
 React/Vite experience composed of film sequences and interactive sections, using GSAP, Lenis and Three.js for scroll-led motion and visual storytelling.
 
-[Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/humn.md) · [Showcase](https://humn.digitalprodigy.dev/)
+[Source](https://github.com/ProdigyProjectStudios/HUMN) · [Showcase](https://humn.digitalprodigy.dev/)
 
 ### Wattlebridge — Technical recruitment homepage concept
 
 React/TypeScript delivery showcase with supplied brand artwork, locally served optimized imagery, responsive layouts and custom motion. The motion module includes reduced-motion detection, scroll interpolation and cleanup. A homepage concept, not a claim of a commissioned completed site.
 
-[Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/wattlebridge.md) · [Showcase](https://wattlebridge.digitalprodigy.dev/) · [Motion implementation overview](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/wattlebridge.md#motion-implementation)
+[Source](https://github.com/ProdigyProjectStudios/wattlebridge-technical-recruitment) · [Showcase](https://wattlebridge.digitalprodigy.dev/) · [Motion implementation](https://github.com/ProdigyProjectStudios/wattlebridge-technical-recruitment/blob/main/src/motion.ts)
 
 ### Design Studio Perth — Packaging website concept
 
