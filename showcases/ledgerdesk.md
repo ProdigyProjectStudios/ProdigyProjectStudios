@@ -4,6 +4,19 @@
 
 [← Portfolio overview](../README.md)
 
+## Product walkthrough
+
+<img src="../assets/showcase/commercial/ledgerdesk-investigation.webp" alt="LedgerDesk AP investigation desk" width="100%" />
+
+<table><tr>
+<td width="50%" valign="top"><img src="../assets/showcase/commercial/ledgerdesk-evidence.webp" alt="LedgerDesk AP evidence index" width="100%" /><br/><sub>Evidence index</sub></td>
+<td width="50%" valign="top"><img src="../assets/showcase/commercial/ledgerdesk-review.webp" alt="LedgerDesk AP review queue" width="100%" /><br/><sub>Review queue</sub></td>
+</tr></table>
+
+<img src="../assets/showcase/commercial/ledgerdesk-quality.webp" alt="LedgerDesk AP quality report" width="100%" />
+
+<sub>Quality report · classification and attachment coverage</sub>
+
 ## Engineering scope
 
 ### Intake and extraction
