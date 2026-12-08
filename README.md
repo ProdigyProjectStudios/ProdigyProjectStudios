@@ -8,11 +8,11 @@
 
 <p align="center"><a href="https://digitalprodigy.dev"><b>Portfolio</b></a> · <a href="https://www.linkedin.com/in/aaron-g-990a23369/">LinkedIn</a> · <a href="https://github.com/ProdigyProjectStudios?tab=repositories">Repositories</a> · Ireland / remote</p>
 
-<p align="center"><a href="#01--advanced-ai-and-engineering-infrastructure">01 — AI infrastructure</a> &nbsp; / &nbsp; <a href="#02--commercial-full-stack-products-and-saas">02 — Product engineering</a> &nbsp; / &nbsp; <a href="#03--premium-frontend-engineering">03 — Frontend</a></p>
+<p align="center"><a href="#01--advanced-ai--engineering-infrastructure">01 — AI infrastructure</a> &nbsp; / &nbsp; <a href="#02--commercial-client-delivery--lead-engineering">02 — Client delivery</a> &nbsp; / &nbsp; <a href="#03--full-stack-product-engineering">03 — Product engineering</a> &nbsp; / &nbsp; <a href="#04--premium-frontend--creative-engineering">04 — Frontend</a></p>
 
 ---
 
-## 01 — Advanced AI and Engineering Infrastructure
+## 01 — Advanced AI & Engineering Infrastructure
 
 <sub><b>CONTROL PLANES / EVIDENCE SYSTEMS / DURABLE EXECUTION</b></sub>
 
@@ -128,6 +128,17 @@ flowchart LR
 
 **Structured consultation and voice interfaces** · Independent engineering build
 
+<img src="assets/showcase/supplied/syntra-discover.webp" alt="Syntra consultation discovery interface" width="100%" />
+
+<table><tr>
+<td width="50%"><img src="assets/showcase/supplied/syntra-solutions.webp" alt="Syntra solutions and consultation transcript" width="100%" /><br/><sub>Solutions and consultation</sub></td>
+<td width="50%"><img src="assets/showcase/supplied/syntra-brief-demo.webp" alt="Syntra working brief demo" width="100%" /><br/><sub>Working brief · local-memory demo</sub></td>
+</tr></table>
+
+<img src="assets/showcase/supplied/syntra-voice-concept.webp" alt="Syntra simulated voice concept" width="100%" />
+
+<sub>Voice concept · simulated</sub>
+
 Syntra brings consultation, advisor routes and structured briefs into a single product experience. Its Express API supports conversation and voice-session endpoints, with PostgreSQL and Drizzle persistence for conversations and briefs.
 
 `Express` · `PostgreSQL / Drizzle` · `Voice sessions`
@@ -138,9 +149,55 @@ The showcase demonstrates consultation and voice interfaces; it is not a claim o
 
 ---
 
-## 02 — Commercial Full-Stack Products and SaaS
+## 02 — Commercial Client Delivery & Lead Engineering
 
 <sub><b>CLIENT DELIVERY / COMMERCIAL WORKFLOWS / PRODUCT ARCHITECTURE</b></sub>
+
+### Scott Oldford ecosystem — Lead engineering across digital products
+
+**Lead engineer · Cross-platform commercial delivery**
+
+I worked as lead engineer across much of Scott Oldford’s digital product ecosystem, collaborating in a small team on digital products and AI-led experiences. My work on Online Scaling Agents included subscription experiences, scaling agents, and training and session flows. ScottOldford.com and Online Business Accelerator are presented as one platform here.
+
+<img src="assets/showcase/commercial/scott-oldford.webp" alt="Scott Oldford website" width="100%" />
+
+**ScottOldford.com** · [Visit platform](https://scottoldford.com)
+
+<img src="assets/showcase/commercial/mindset-mentor.webp" alt="Mindset Mentor AI landing page" width="100%" />
+
+**Mindset Mentor AI** · [Visit platform](https://mindsetmentorai.com)
+
+<img src="assets/showcase/commercial/scaling-agents-redirect.webp" alt="Current destination of the Online Business Scaling Agents address" width="100%" />
+
+**Online Business Scaling Agents** · [Visit address](https://onlinebusinessscalingagents.com) · The address currently redirects to an AI-agents landing page.
+
+[Explore the engagement](showcases/scott-oldford-ecosystem.md)
+
+---
+
+### MySBS — AI workspace and product engineering
+
+**Commercial client delivery · Founder Steve Witt**
+
+I helped take an early frontend through further implementation, owning feature architecture, AI and API integrations, and beta issue triage and fixes. MySBS is shown separately from the Scott Oldford ecosystem.
+
+<img src="assets/showcase/commercial/mysbs.webp" alt="MySBS AI workspace landing page" width="100%" />
+
+[Visit MySBS](https://thesmartbusinesssystem.com/my-sbs/) · [Engineering showcase](showcases/mysbs.md)
+
+---
+
+### Grovemade OS — Sports infrastructure platform
+
+**Commercial project · Selected contribution**
+
+<img src="assets/showcase/commercial/grovemade-os.webp" alt="Grovemade OS investor demo overview" width="100%" />
+
+A public-facing investor demo for a sports data platform. This visual documents the platform in context; the displayed figures are demo content and are not presented as verified outcomes. My work formed part of the wider project.
+
+[View Grovemade OS](https://grovemade-os.digitalprodigy.dev/) · [Project showcase](showcases/grovemade-os.md)
+
+---
 
 ### Aurixa — Luxury real estate intelligence
 
@@ -158,6 +215,107 @@ React + Strapi/PostgreSQL property platform. Structured property and inquiry sch
 </details>
 
 ---
+
+## 03 — Full-Stack Product Engineering
+
+<sub><b>PRODUCT SYSTEMS / APPLICATIONS / WORKFLOW ENGINEERING</b></sub>
+
+### PrestigeEdge — Property operations and deal room
+
+<img src="assets/showcase/commercial/prestigeedge.webp" alt="PrestigeEdge property platform" width="100%" />
+
+A property platform with JWT and role-based access, property operations and an NDA-gated Deal Room. The signature-provider boundary includes demo behaviour; production identity and storage are future work.
+
+[Source and technical documentation](https://github.com/ProdigyProjectStudios/prestigeedge-proptech-platform) · [Live showcase](https://prestige-edge.digitalprodigy.dev)
+
+---
+
+### RPM Tuning Logic — Automotive calibration experience
+
+<img src="assets/showcase/commercial/rpm.webp" alt="RPM Tuning Logic automotive calibration homepage" width="100%" />
+
+A design-led automotive tuning experience with service, pricing and booking entry points. Source-level architecture will be documented when the code is available.
+
+[Visit RPM Tuning Logic](https://rpmtuninglogic.digitalprodigy.dev) · [Project showcase](showcases/rpm-tuning-logic.md)
+
+---
+
+## 04 — Premium Frontend & Creative Engineering
+
+<sub><b>CREATIVE DIRECTION / RESPONSIVE INTERFACES / MOTION SYSTEMS</b></sub>
+
+### Mormac — Packaging website concept
+
+**Design Studio Perth** · Initial homepage concept developed in one day
+
+<img src="assets/showcase/mormac/hero.webp" alt="Mormac homepage concept with packaging machinery visual" width="100%" />
+
+A packaging and machinery homepage concept developed through Design Studio Perth. The work brings product discovery, machinery browsing and enquiry pathways together in a distinctive industrial visual language. The one-day timeline refers to the initial homepage concept, with subsequent refinement separate from that initial build.
+
+[View concept](https://mormac.designstudioperth.com.au)
+
+<img src="assets/showcase/mormac/product-range.webp" alt="Mormac packaging product range" width="100%" />
+
+<sub>Packaging range</sub>
+
+<img src="assets/showcase/mormac/machinery.webp" alt="Mormac machinery selection" width="100%" />
+
+<sub>Machinery selection</sub>
+
+<img src="assets/showcase/mormac/flute-selector.webp" alt="Mormac carton flute selector" width="100%" />
+
+<sub>Carton flute specification</sub>
+
+<img src="assets/showcase/mormac/service-record.webp" alt="Mormac service record section" width="100%" />
+
+<sub>Service record</sub>
+
+<img src="assets/showcase/mormac/demo-process.webp" alt="Mormac machinery demonstration process" width="100%" />
+
+<sub>Demonstration process</sub>
+
+<img src="assets/showcase/mormac/enquiry.webp" alt="Mormac enquiry section" width="100%" />
+
+<sub>Enquiry</sub>
+
+This is a visual showcase of a homepage concept, not a claim of a completed full-site rebuild. Client source code is not included.
+
+---
+
+### HUMN — Cinematic scroll-film experience
+
+<img src="assets/showcase/supplied/humn-hero.webp" alt="HUMN cinematic opening scene" width="100%" />
+
+<table><tr>
+<td width="50%"><img src="assets/showcase/supplied/humn-neural.webp" alt="HUMN neural visual" width="100%" /><br/><sub>Neural visual</sub></td>
+<td width="50%"><img src="assets/showcase/supplied/humn-origin.webp" alt="HUMN origin chapter" width="100%" /><br/><sub>Origin</sub></td>
+</tr><tr>
+<td width="50%"><img src="assets/showcase/supplied/humn-judgment.webp" alt="HUMN judgment chapter" width="100%" /><br/><sub>Judgment</sub></td>
+<td width="50%"><img src="assets/showcase/supplied/humn-evolve.webp" alt="HUMN evolve chapter" width="100%" /><br/><sub>Evolve</sub></td>
+</tr></table>
+
+React/Vite experience composed of film sequences and interactive sections, using GSAP, Lenis and Three.js for scroll-led motion and visual storytelling.
+
+[Source](https://github.com/ProdigyProjectStudios/HUMN) · [Showcase](https://humn.digitalprodigy.dev/)
+
+### Wattlebridge — Technical recruitment homepage concept
+
+React/TypeScript delivery showcase with supplied brand artwork, locally served optimized imagery, responsive layouts and custom motion. The motion module includes reduced-motion detection, scroll interpolation and cleanup. A homepage concept, not a claim of a commissioned completed site.
+
+[Source](https://github.com/ProdigyProjectStudios/wattlebridge-technical-recruitment) · [Showcase](https://wattlebridge.digitalprodigy.dev/) · [Motion implementation](https://github.com/ProdigyProjectStudios/wattlebridge-technical-recruitment/blob/main/src/motion.ts)
+
+
+### MUA EVE — Creative beauty experience
+
+<img src="assets/showcase/commercial/mua-eve.webp" alt="MUA EVE beauty website" width="100%" />
+
+A visual showcase of the beauty and enquiry experience. Implementation details and technical stack are not asserted here.
+
+[Visit MUA EVE](https://muaeve.digitalprodigy.dev) · [Project showcase](showcases/mua-eve.md)
+
+---
+
+### More full-stack product work
 
 ### FlowCraft AI
 
@@ -211,61 +369,6 @@ React + Strapi/PostgreSQL property platform. Structured property and inquiry sch
 
 ---
 
-## 03 — Premium Frontend Engineering
-
-<sub><b>CREATIVE DIRECTION / RESPONSIVE INTERFACES / MOTION SYSTEMS</b></sub>
-
-### HUMN — Cinematic scroll-film experience
-
-<img src="assets/showcase/supplied/humn-hero.webp" alt="HUMN cinematic opening scene" width="100%" />
-
-<table><tr>
-<td width="50%"><img src="assets/showcase/supplied/humn-neural.webp" alt="HUMN neural visual" width="100%" /><br/><sub>Neural visual</sub></td>
-<td width="50%"><img src="assets/showcase/supplied/humn-origin.webp" alt="HUMN origin chapter" width="100%" /><br/><sub>Origin</sub></td>
-</tr><tr>
-<td width="50%"><img src="assets/showcase/supplied/humn-judgment.webp" alt="HUMN judgment chapter" width="100%" /><br/><sub>Judgment</sub></td>
-<td width="50%"><img src="assets/showcase/supplied/humn-evolve.webp" alt="HUMN evolve chapter" width="100%" /><br/><sub>Evolve</sub></td>
-</tr></table>
-
-React/Vite experience composed of film sequences and interactive sections, using GSAP, Lenis and Three.js for scroll-led motion and visual storytelling.
-
-[Source](https://github.com/ProdigyProjectStudios/HUMN) · [Showcase](https://humn.digitalprodigy.dev/)
-
-### Wattlebridge — Technical recruitment homepage concept
-
-React/TypeScript delivery showcase with supplied brand artwork, locally served optimized imagery, responsive layouts and custom motion. The motion module includes reduced-motion detection, scroll interpolation and cleanup. A homepage concept, not a claim of a commissioned completed site.
-
-[Source](https://github.com/ProdigyProjectStudios/wattlebridge-technical-recruitment) · [Showcase](https://wattlebridge.digitalprodigy.dev/) · [Motion implementation](https://github.com/ProdigyProjectStudios/wattlebridge-technical-recruitment/blob/main/src/motion.ts)
-
-### Mormac — Packaging website concept
-
-**Design Studio Perth** · Initial homepage concept developed in one day
-
-<img src="assets/showcase/mormac/hero.webp" alt="Mormac homepage concept with packaging machinery visual" width="100%" />
-
-A packaging and machinery homepage concept developed through Design Studio Perth. The work brings product discovery, machinery browsing and enquiry pathways together in a distinctive industrial visual language. The one-day timeline refers to the initial homepage concept, with subsequent refinement separate from that initial build.
-
-[View concept](https://mormac.designstudioperth.com.au)
-
-<details>
-<summary><b>Explore the concept — product range, machinery and material specification</b></summary>
-
-<table><tr>
-<td width="50%"><img src="assets/showcase/mormac/product-range.webp" alt="Mormac packaging product range" width="100%" /><br/><sub>Packaging range</sub></td>
-<td width="50%"><img src="assets/showcase/mormac/machinery.webp" alt="Mormac machinery selection" width="100%" /><br/><sub>Machinery selection</sub></td>
-</tr><tr>
-<td width="50%"><img src="assets/showcase/mormac/flute-selector.webp" alt="Mormac carton flute selector" width="100%" /><br/><sub>Carton flute specification</sub></td>
-<td width="50%"><img src="assets/showcase/mormac/service-record.webp" alt="Mormac service record section" width="100%" /><br/><sub>Service record</sub></td>
-</tr><tr>
-<td width="50%"><img src="assets/showcase/mormac/demo-process.webp" alt="Mormac machinery demonstration process" width="100%" /><br/><sub>Demonstration process</sub></td>
-<td width="50%"><img src="assets/showcase/mormac/enquiry.webp" alt="Mormac enquiry section" width="100%" /><br/><sub>Enquiry</sub></td>
-</tr></table>
-</details>
-
-This is a visual showcase of a homepage concept, not a claim of a completed full-site rebuild. Client source code is not included.
-
----
-
 ## Engineering approach
 
 <p align="center"><img src="./assets/system-ownership.svg" alt="Product, API, data, AI, reliability and deployment responsibilities" width="100%" /></p>
@@ -290,3 +393,4 @@ Available for AI-native implementation, technical product delivery and agency en
 [Explore the portfolio](https://digitalprodigy.dev) · [Connect on LinkedIn](https://www.linkedin.com/in/aaron-g-990a23369/)
 
 </div>
+
