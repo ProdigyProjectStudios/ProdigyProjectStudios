@@ -14,7 +14,7 @@ The documented account of the engagement includes lead engineering on subscripti
 
 ## Visual evidence
 
-![Scott Oldford public website](../assets/showcase/commercial/scott-oldford.webp)
+![Scott Oldford training and video landing page](../assets/showcase/commercial/scott-oldford.webp)
 
 ![Mindset Mentor AI public landing](../assets/showcase/commercial/mindset-mentor.webp)
 
