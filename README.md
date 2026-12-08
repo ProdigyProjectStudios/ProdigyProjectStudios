@@ -209,6 +209,10 @@ React + Strapi/PostgreSQL property platform. Structured property and inquiry sch
 
 [Source](https://github.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence) · [Showcase](https://aurixa.digitalprodigy.dev) · [Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/aurixa.md)
 
+<img src="assets/showcase/commercial/aurixa-properties.webp" alt="Aurixa property discovery and filters" width="100%" />
+
+<sub>Property discovery and filters</sub>
+
 <details>
 <summary><b>Explore the property experience</b></summary>
 <table><tr><td width="50%"><img src="https://raw.githubusercontent.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence/main/docs/screenshots/property-discovery.png" alt="Aurixa property discovery" width="100%"/></td><td width="50%"><img src="https://raw.githubusercontent.com/ProdigyProjectStudios/aurixa-luxury-real-estate-intelligence/main/docs/screenshots/property-detail.png" alt="Aurixa property detail" width="100%"/></td></tr></table>
@@ -332,13 +336,6 @@ A visual showcase of the beauty and enquiry experience. Implementation details a
 ---
 
 <table><tr>
-<td width="50%" valign="top">
-<h3>PrestigeEdge</h3>
-<p><sub><b>Client-work case study · staged implementation</b></sub></p>
-<img src="assets/showcase/prestigeedge-deal-room.jpg" alt="PrestigeEdge application screenshot" width="100%" />
-<p>JWT/role-based access, property operations, NDA-gated Deal Room, envelope ownership and staged disclosure. Signature-provider boundary includes demo behavior.</p>
-<p><a href="https://github.com/ProdigyProjectStudios/prestigeedge-proptech-platform">Source</a> · <a href="https://prestige-edge.digitalprodigy.dev">Showcase</a></p>
-</td>
 <td width="50%" valign="top">
 <h3>Altura</h3>
 <p><sub><b>Independent hospitality prototype</b></sub></p>
