@@ -72,7 +72,7 @@ The demonstration uses synthetic business data. Observed intervals are measured 
 
 ### IntegrationOS — Workflow infrastructure, Document AI &amp; PropertyOps
 
-**Durable execution across operational boundaries** · Independent engineering ecosystem · Source currently private
+**Durable execution across operational boundaries** · Independent engineering ecosystem · Public source repository
 
 A SQL-backed workflow engine, document-review surface and property operations product share a versioned execution and evidence model.
 
@@ -92,13 +92,13 @@ A SQL-backed workflow engine, document-review surface and property operations pr
 
 `React Flow` · `TypeScript / JavaScript` · `Worker runtime` · `D1 / SQLite` · `OpenTelemetry`
 
-[Interactive ecosystem showcase](https://integrationos.digitalprodigy.dev/portfolio) · [Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/integrationos.md)
+[Source](https://github.com/ProdigyProjectStudios/integrations-os) · [Interactive ecosystem showcase](https://integrationos.digitalprodigy.dev/portfolio) · [Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/integrationos.md)
 
 ---
 
 ### LedgerDesk AP — Evidence-Grounded Financial Intelligence
 
-**Read-only financial evidence investigation** · Standalone engineering project · Source currently private
+**Read-only financial evidence investigation** · Standalone engineering project · Public source repository
 
 <img src="assets/showcase/commercial/ledgerdesk-investigation.webp" alt="LedgerDesk AP investigation desk" width="100%" />
 
@@ -131,7 +131,7 @@ flowchart LR
     E --> F
 ```
 
-[Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/ledgerdesk.md) · Source private; demo publication pending confidentiality and rights review.
+[Source](https://github.com/ProdigyProjectStudios/ledgerdesk-ap) · [Engineering case study](https://github.com/ProdigyProjectStudios/ProdigyProjectStudios/blob/main/showcases/ledgerdesk.md)
 
 ---
 
@@ -170,40 +170,33 @@ The showcase demonstrates consultation and voice interfaces; it is not a claim o
 
 I worked as lead engineer across much of Scott Oldford’s digital product ecosystem, collaborating in a small team on digital products and AI-led experiences. My work on Online Scaling Agents included subscription experiences, scaling agents, and training and session flows. ScottOldford.com and Online Business Accelerator are presented as one platform here.
 
-<img src="assets/showcase/commercial/scott-new-support.webp" alt="Scott Oldford homepage" width="100%" />
-
-**ScottOldford.com** · [Visit platform](https://scottoldford.com)
-
-
-<img src="assets/showcase/commercial/scott-new-hero.webp" alt="Scott Oldford AI agents landing page" width="100%" />
-
-**Online Business Scaling Agents** · [Visit address](https://onlinebusinessscalingagents.com) · The address currently redirects to an AI-agents landing page.
+<table><tr>
+<td width="50%" valign="top"><img src="assets/showcase/commercial/scott-new-support.webp" alt="Scott Oldford homepage" width="100%" /><br/><b>ScottOldford.com</b> · <a href="https://scottoldford.com">Visit platform</a></td>
+<td width="50%" valign="top"><img src="assets/showcase/commercial/scott-new-hero.webp" alt="Scott Oldford AI agents landing page" width="100%" /><br/><b>Online Business Scaling Agents</b> · <a href="https://onlinebusinessscalingagents.com">Visit address</a><br/><sub>Currently redirects to an AI-agents landing page.</sub></td>
+</tr></table>
 
 [Explore the engagement](showcases/scott-oldford-ecosystem.md)
 
 ---
 
-### MySBS — AI workspace and product engineering
-
-**Commercial client delivery · Founder Steve Witt**
-
-I helped take an early frontend through further implementation, owning feature architecture, AI and API integrations, and beta issue triage and fixes. MySBS is shown separately from the Scott Oldford ecosystem.
-
+<table><tr>
+<td width="50%" valign="top">
+<a name="mysbs--ai-workspace-and-product-engineering"></a>
+<h3>MySBS — AI workspace and product engineering</h3>
+<p><sub><b>Commercial client delivery · Founder Steve Witt</b></sub></p>
 <img src="assets/showcase/commercial/mysbs.webp" alt="MySBS AI workspace landing page" width="100%" />
-
-[Visit MySBS](https://thesmartbusinesssystem.com/my-sbs/) · [Engineering showcase](showcases/mysbs.md)
-
----
-
-### Grovemade OS — Sports infrastructure platform
-
-**Commercial project · Selected contribution**
-
+<p>I helped take an early frontend through further implementation, owning feature architecture, AI and API integrations, and beta issue triage and fixes. MySBS is shown separately from the Scott Oldford ecosystem.</p>
+<p><a href="https://thesmartbusinesssystem.com/my-sbs/">Visit MySBS</a> · <a href="showcases/mysbs.md">Engineering showcase</a></p>
+</td>
+<td width="50%" valign="top">
+<a name="grovemade-os--sports-infrastructure-platform"></a>
+<h3>Grovemade OS — Sports infrastructure platform</h3>
+<p><sub><b>Commercial project · Selected contribution</b></sub></p>
 <img src="assets/showcase/commercial/grovemade-os.webp" alt="Grovemade OS investor demo overview" width="100%" />
-
-A public-facing investor demo for a sports data platform. This visual documents the platform in context; the displayed figures are demo content and are not presented as verified outcomes. My work formed part of the wider project.
-
-[View Grovemade OS](https://grovemade-os.digitalprodigy.dev/) · [Project showcase](showcases/grovemade-os.md)
+<p>A public-facing investor demo for a sports data platform. This visual documents the platform in context; the displayed figures are demo content and are not presented as verified outcomes. My work formed part of the wider project.</p>
+<p><a href="https://grovemade-os.digitalprodigy.dev/">View Grovemade OS</a> · <a href="showcases/grovemade-os.md">Project showcase</a></p>
+</td>
+</tr></table>
 
 ---
 
@@ -244,11 +237,13 @@ A property platform with JWT and role-based access, property operations and an N
 
 ### RPM Tuning Logic — Automotive calibration experience
 
-<img src="assets/showcase/commercial/rpm.webp" alt="RPM Tuning Logic automotive calibration homepage" width="100%" />
-
-A design-led automotive tuning experience with service, pricing and booking entry points. Source-level architecture will be documented when the code is available.
-
-[Visit RPM Tuning Logic](https://rpmtuninglogic.digitalprodigy.dev) · [Project showcase](showcases/rpm-tuning-logic.md)
+<table><tr>
+<td width="50%" valign="top"><img src="assets/showcase/commercial/rpm.webp" alt="RPM Tuning Logic automotive calibration homepage" width="100%" /></td>
+<td width="50%" valign="top">
+<p>A design-led automotive tuning experience with service, pricing and booking entry points. Source-level architecture will be documented when the code is available.</p>
+<p><a href="https://rpmtuninglogic.digitalprodigy.dev">Visit RPM Tuning Logic</a> · <a href="showcases/rpm-tuning-logic.md">Project showcase</a></p>
+</td>
+</tr></table>
 
 ---
 
