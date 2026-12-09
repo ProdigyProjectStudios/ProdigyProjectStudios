@@ -170,15 +170,12 @@ The showcase demonstrates consultation and voice interfaces; it is not a claim o
 
 I worked as lead engineer across much of Scott Oldford’s digital product ecosystem, collaborating in a small team on digital products and AI-led experiences. My work on Online Scaling Agents included subscription experiences, scaling agents, and training and session flows. ScottOldford.com and Online Business Accelerator are presented as one platform here.
 
-<img src="assets/showcase/commercial/scott-oldford.webp" alt="Scott Oldford training and video landing page" width="100%" />
+<img src="assets/showcase/commercial/scott-new-hero.webp" alt="Scott Oldford training and video landing page" width="100%" />
 
 **ScottOldford.com** · [Visit platform](https://scottoldford.com)
 
-<img src="assets/showcase/commercial/mindset-mentor.webp" alt="Mindset Mentor AI landing page" width="100%" />
 
-**Mindset Mentor AI** · [Visit platform](https://mindsetmentorai.com)
-
-<img src="assets/showcase/commercial/scaling-agents-redirect.webp" alt="Current destination of the Online Business Scaling Agents address" width="100%" />
+<img src="assets/showcase/commercial/scott-new-support.webp" alt="Scott Oldford AI agents landing page" width="100%" />
 
 **Online Business Scaling Agents** · [Visit address](https://onlinebusinessscalingagents.com) · The address currently redirects to an AI-agents landing page.
 
